@@ -1,8 +1,8 @@
-Alisa：main
+alisa6636：main
 
 Daisy：feature/matrix_transpose、feature/matrix_addition
 
-fayecat01：feature/matrix_mult
+fayecat01：feature/matrix_elementwise_mult、feature/matrix_mult
 
 zx568：feature/inv_matrix
 
